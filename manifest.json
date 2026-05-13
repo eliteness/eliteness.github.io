@@ -8,7 +8,7 @@
   "background_color": "#001337",
   "icons": [
     {
-      "src": "https://ftm.guru/icons/256.png",
+      "src": "https://ftm1337.eliteness.network/icons/256.png",
       "type": "image/png",
       "sizes": "any"
     }
@@ -19,7 +19,7 @@
       "url": "./ethena",
       "icons": [
         {
-          "src": "https://ftm.guru/icons/ethena.png",
+          "src": "https://ftm1337.eliteness.network/icons/ethena.png",
           "type": "image/png",
           "sizes": "any"
         }
@@ -31,7 +31,7 @@
       "url": "./e3",
       "icons": [
         {
-          "src": "https://ftm.guru/icons/e3.png",
+          "src": "https://ftm1337.eliteness.network/icons/e3.png",
           "type": "image/png",
           "sizes": "any"
         }
@@ -41,14 +41,14 @@
   ],
   "screenshots": [
     {
-      "src": "https://ftm.guru/icons/ftmguru-landing.png",
+      "src": "https://ftm1337.eliteness.network/icons/ftmguru-landing.png",
       "sizes": "any",
       "type": "image/png",
       "form_factor": "wide",
       "label": "Guru Network DAO"
     },
     {
-      "src": "https://ftm.guru/icons/ftmguru-landing.png",
+      "src": "https://ftm1337.eliteness.network/icons/ftmguru-landing.png",
       "sizes": "any",
       "type": "image/png",
       "form_factor": "narrow",

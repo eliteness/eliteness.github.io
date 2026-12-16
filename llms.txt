@@ -1,0 +1,59 @@
+# Eliteness.Network
+
+> A public directory of popular Guru Network decentralized applications (DApps).
+
+The directory groups projects by function. Project availability, features, and supported networks may change; consult each linked application and its documentation for current details.
+
+## Token tools and bridges
+
+- [$ELITE bridge](https://eliteness.network/bridge/elite): Move ELITE across supported chains.
+- [MCLB bridge](https://eliteness.network/bridge/mclb): Move MCLB across supported chains.
+- [BOL bridge](https://eliteness.network/bridge/bol): Move BOL across supported chains.
+- [FIERY bridge](https://eliteness.network/bridge/fiery): Move FIERY across supported chains.
+- [TRENCHES bridge](https://eliteness.network/bridge/trenches): Move TRENCHES across supported chains.
+- [fMULTI bridge](https://eliteness.network/bridge/fmulti): Move fMULTI across supported chains.
+- [Convert original ELITE](https://eliteness.network/e3/250-10): Convert original ELITE on Fantom Opera to the new Omnichain ELITE token.
+- [Omnichain Explorer](https://layerzeroscan.com/protocol/eliteness-network): Track tokens using the ElitenessOFT standard.
+
+## DEX and lending applications
+
+- [E3](https://eliteness.network/e3): Liquidity Book AMM engine and customizable liquidity-shape tools.
+- [THICK / 2THICK](https://eliteness.network/thick): Protocol-agnostic concentrated-liquidity DEX.
+- [ELMA](https://eliteness.network/elma): Lending-market yield aggregation.
+- [veNFT app](https://eliteness.network/venftapp/retro): Lending and borrowing against veNFTs.
+
+## Yield, staking, and liquidity tools
+
+- [eTHENA](https://eliteness.network/ethena): Liquid wrapper and vote optimizer for Thena governance NFTs.
+- [stakeTHENA](https://eliteness.network/ethena/vault): Auto-compounding eTHENA vault.
+- [eliteRingsScUSD](https://eliteness.network/rings/scusd): Liquid wrapper and vote optimizer for Rings/Trevee governance NFTs.
+- [eliteRingsScETH](https://eliteness.network/rings/sceth): Liquid wrapper and vote optimizer for Rings/Trevee governance NFTs.
+- [El Ramses](https://eliteness.network/el-ramses): Liquid wrapper and vote optimizer for Ramses.Exchange governance NFTs.
+- [El Chronos](https://eliteness.network/el-chronos): Liquid wrapper and vote optimizer for Chronos.Finance governance NFTs.
+- [El Retro](https://eliteness.network/el-retro): Liquid wrapper and vote optimizer for Retro.Finance governance NFTs.
+- [El Snek](https://eliteness.network/el-snek): Liquid wrapper and vote optimizer for Snek.Finance governance NFTs.
+- [ERC-4626 App](https://eliteness.network/erc4626): Interface for minting and redeeming ERC-4626 assets.
+- [Fertilizer](https://eliteness.network/fertilizer): Automated liquidity management on Fantom.
+- [Fertilizer on Base](https://eliteness.network/fertilizer/base): Automated liquidity management on Base.
+- [eliteMorphexMLP](https://eliteness.network/elite-morphex-mlp): Morphex MLP wrapper.
+- [Lite Farmlands](https://eliteness.network/farmlands): Farming-as-a-Service platform.
+- [XELITE](https://eliteness.network/xelite): Interest-bearing, fractionalized ELITE.
+- [MCLB Lockless mFTM](https://eliteness.network/mftm): Liquid-staking token for FTM locked on validator nodes.
+- [Lockless SWKAVA](https://eliteness.network/lockless): Liquid-staking token for KAVA locked on validator nodes.
+- [eLOCKS](https://eliteness.network/elocks): Financial NFTs for tokenizing gauged principal and yields.
+
+## Analytics
+
+- [Treasury Tracker](https://eliteness.network/treasury): Treasury allocation and PnL reporting.
+- [Compare Solidly forks](https://eliteness.network/compare-solidly): Side-by-side comparison of Solidly forks.
+- [Compare liquid wrappers](https://eliteness.network/compare-wrappers): Comparison charts for liquid wrappers.
+- [Dune dashboard](https://dune.com/eliteness)
+- [DefiLlama protocol page](https://defillama.com/protocol/guru-network-dao)
+
+## Documentation and community
+
+- [Documentation](https://ftm1337.eliteness.network/docs)
+- [Discord](https://discord.gg/QpyfMarNrV)
+- [X / Twitter](https://twitter.com/FTM1337)
+- [ELITE on CoinMarketCap](https://coinmarketcap.com/currencies/elite-1337)
+- [FTM Guru on CoinGecko](https://www.coingecko.com/en/coins/ftm-guru)
